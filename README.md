@@ -51,7 +51,7 @@ It strengthens my foundation in using Python, statistical techniques and data vi
 
 ## Certificate
 
-View my [Cisco Data Science Essentials with Python Certificate](./Cisco%20Data%20Science%20Essentials%20with%20Python.png)
+View my [Cisco Data Science Essentials with Python Certificate](./Cisco%20Data%20Science%20Essentials%20with%20Python%20Certificate.png)
 
 
 
