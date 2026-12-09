@@ -51,7 +51,8 @@ It strengthens my foundation in using Python, statistical techniques and data vi
 
 ## Certificate
 
-See the certificate image included in this repository for evidence of course completion.
+View my <img width="1485" height="277" alt="image" src="https://github.com/user-attachments/assets/54d6f2d6-2f2f-48e5-9438-149a1b6f15a3" />
+
 
 
 **Issued by:** Cisco Networking Academy
